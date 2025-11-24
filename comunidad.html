@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Comunidad - MathHub</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Roboto',sans-serif}
+    body{background:#f5f7fa;color:#1f2937}
+    .navbar{background:linear-gradient(90deg,#6a11cb,#2575fc);padding:1rem 1.5rem;color:#fff;display:flex;align-items:center;justify-content:space-between}
+    nav a{color:#fff;margin-left:1rem;text-decoration:none;font-weight:500}
+    .container{max-width:1100px;margin:2rem auto;padding:1rem}
+    .hero{display:flex;gap:1rem;align-items:center;margin-bottom:1.25rem}
+    .logo{width:72px;height:72px;border-radius:12px;object-fit:cover}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1rem}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}}
+    .card{background:#fff;padding:1.2rem;border-radius:12px;box-shadow:0 8px 20px rgba(2,6,23,0.06)}
+  </style>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <h1>MathHub — Comunidad</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="recomendaciones.html">Recomendaciones</a>
+      <a href="progreso.html">Progreso</a>
+      <a href="eventos.html">Eventos</a>
+    </nav>
+  </div>
+
+  <main class="container">
+
+    <div class="hero">
+      <img class="logo" src="/mnt/data/8ccd6e2a-6135-416e-b93d-774a0050c91a.png">
+      <div>
+        <h2>Comunidad y grupos de estudio</h2>
+        <p>Interactúa con otros estudiantes de matemáticas avanzadas y estadística.</p>
+      </div>
+    </div>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Grupo: Estadística Intermedia</h3>
+        <p>Discusión de ejercicios de regresión y análisis multivariado.</p>
+        <p><strong>Miembros:</strong> 182</p>
+      </div>
+
+      <div class="card">
+        <h3>Foro: Teoría de Probabilidad</h3>
+        <p>Preguntas frecuentes sobre distribuciones continuas y límites.</p>
+        <p><strong>Posts recientes:</strong> 41</p>
+      </div>
+
+      <div class="card">
+        <h3>Grupo: Cálculo Avanzado</h3>
+        <p>Tema actual: integrales múltiples y transformaciones.</p>
+        <p><strong>Miembros:</strong> 95</p>
+      </div>
+
+      <div class="card">
+        <h3>Foro: Métodos Numéricos</h3>
+        <p>Aprende sobre convergencia y estabilidad de algoritmos.</p>
+        <p><strong>Posts recientes:</strong> 33</p>
+      </div>
+
+    </div>
+
+  </main>
+
+</body>
+</html>

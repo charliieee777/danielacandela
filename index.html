@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plataforma Educativa Mockup</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset y fuentes */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      padding: 1rem 2rem;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .navbar h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .navbar nav a {
+      color: #fff;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .navbar nav a:hover {
+      color: #ffd700;
+    }
+
+    /* Dashboard */
+    .dashboard {
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 1.5rem;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      color: #2575fc;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    /* Niveles */
+    .levels {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .level-card {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      width: 200px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .level-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .level-card h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Biblioteca */
+    .library {
+      margin-top: 3rem;
+      padding: 2rem;
+    }
+
+    .library h2 {
+      margin-bottom: 1rem;
+      color: #6a11cb;
+    }
+
+    .library-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .library-item {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.07);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .library-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+    }
+
+    .library-item h4 {
+      margin-bottom: 0.5rem;
+      color: #2575fc;
+    }
+
+    .library-item p {
+      font-size: 0.85rem;
+      color: #555;
+    }
+
+    /* Comunidad */
+    .community {
+      margin-top: 3rem;
+      padding: 2rem;
+      background: #e0e7ff;
+      border-radius: 15px;
+    }
+
+    .community h2 {
+      margin-bottom: 1rem;
+      color: #6a11cb;
+    }
+
+    .community p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 3rem;
+      padding: 1.5rem;
+      text-align: center;
+      background: #2575fc;
+      color: #fff;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h1>MathHub</h1>
+    <nav>
+      <a href="#levels">Niveles</a>
+      <a href="#library">Biblioteca</a>
+      <a href="#community">Comunidad</a>
+    </nav>
+  </div>
+
+  <!-- Dashboard -->
+  <div class="dashboard">
+
+    <!-- PROGRESO -->
+    <div class="card" onclick="window.location='progreso.html'">
+      <h2>Progreso</h2>
+      <p>Visualiza tu progreso en cursos y módulos completados.</p>
+    </div>
+
+    <!-- RECOMENDACIONES -->
+    <div class="card" onclick="window.location='recomendaciones.html'">
+      <h2>Recomendaciones</h2>
+      <p>Contenido sugerido según tu nivel y desempeño.</p>
+    </div>
+
+    <!-- EVENTOS -->
+    <div class="card" onclick="window.location='eventos.html'">
+      <h2>Eventos</h2>
+      <p>Únete a retos, webinars y actividades de la comunidad.</p>
+    </div>
+
+  </div>
+
+  <!-- Niveles -->
+  <section id="levels" class="levels">
+    <div class="level-card" onclick="window.location='principiante.html'">
+      <h3>Principiante</h3>
+      <p>Álgebra y estadística básica</p>
+    </div>
+
+    <div class="level-card" onclick="window.location='intermedio.html'">
+      <h3>Intermedio</h3>
+      <p>Cálculo y probabilidad avanzada</p>
+    </div>
+
+    <div class="level-card" onclick="window.location='avanzado.html'">
+      <h3>Avanzado</h3>
+      <p>Álgebra lineal y estadística inferencial</p>
+    </div>
+
+    <div class="level-card" onclick="window.location='experto.html'">
+      <h3>Experto</h3>
+      <p>Machine Learning y proyectos prácticos</p>
+    </div>
+  </section>
+
+  <!-- Biblioteca -->
+  <section id="library" class="library">
+    <h2>Biblioteca</h2>
+    <div class="library-items">
+
+      <div class="library-item" onclick="window.location='video-algebra.html'">
+        <h4>Video Álgebra</h4>
+        <p>Conceptos básicos con ejemplos interactivos.</p>
+      </div>
+
+      <div class="library-item" onclick="window.location='pdf-estadistica.html'">
+        <h4>PDF Estadística</h4>
+        <p>Apuntes completos de estadística descriptiva e inferencial.</p>
+      </div>
+
+      <div class="library-item" onclick="window.location='ejercicios-calculo.html'">
+        <h4>Ejercicios Cálculo</h4>
+        <p>Problemas resueltos paso a paso con retroalimentación.</p>
+      </div>
+
+      <div class="library-item" onclick="window.location='simulador-probabilidad.html'">
+        <h4>Simulador Probabilidad</h4>
+        <p>Experimenta con diferentes distribuciones y datasets.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Comunidad -->
+  <section id="community" class="community">
+    <h2>Comunidad</h2>
+    <p>Únete a grupos por nivel, participa en foros y resuelve retos con otros estudiantes.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 MathHub - Plataforma de Aprendizaje
+  </footer>
+
+</body>
+</html>
+
+
+

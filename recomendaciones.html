@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recomendaciones - MathHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Roboto',sans-serif;
+    }
+
+    body{
+      background:#f5f7fa;
+      color:#333;
+    }
+
+    /* Navbar */
+    .navbar{
+      background:linear-gradient(90deg,#6a11cb,#2575fc);
+      padding:1rem 2rem;
+      color:#fff;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .navbar a{
+      color:#fff;
+      text-decoration:none;
+      font-weight:500;
+      margin-left:1rem;
+      transition:0.3s;
+    }
+
+    .navbar a:hover{
+      color:#ffd700;
+    }
+
+    /* Contenedor principal */
+    .container{
+      padding:2rem;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    h1{
+      color:#2575fc;
+      margin-bottom:1rem;
+    }
+
+    /* Feed de tarjetas */
+    .section{
+      margin-bottom:2.5rem;
+    }
+
+    .section h2{
+      color:#6a11cb;
+      margin-bottom:1rem;
+    }
+
+    .card{
+      background:white;
+      padding:1.3rem;
+      border-radius:15px;
+      box-shadow:0 6px 16px rgba(0,0,0,0.1);
+      margin-bottom:1rem;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-6px);
+      box-shadow:0 12px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Botón volver */
+    .back-btn{
+      display:inline-block;
+      padding:0.8rem 1.4rem;
+      background:#2575fc;
+      color:white;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:500;
+      margin-bottom:1.5rem;
+      transition:0.3s;
+    }
+
+    .back-btn:hover{
+      background:#6a11cb;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <h2>MathHub</h2>
+    <nav>
+      <a href="index.html">Inicio</a>
+    </nav>
+  </div>
+
+  <div class="container">
+
+    <a href="index.html" class="back-btn">⟵ Volver al inicio</a>
+
+    <h1>Recomendaciones Personalizadas</h1>
+
+    <!-- 1. Recomendaciones de contenido -->
+    <div class="section">
+      <h2>1. Recomendaciones de Contenido</h2>
+
+      <div class="card">
+        <h3>Cursos o módulos sugeridos</h3>
+        <p>Parece que necesitas refuerzo en probabilidad avanzada. Te recomendamos el módulo <strong>“Distribuciones de probabilidad”</strong>.</p>
+      </div>
+
+      <div class="card">
+        <h3>Videos y tutoriales</h3>
+        <p>Clips cortos sobre conceptos que aún no dominas. Ideal para aprender rápido.</p>
+      </div>
+
+      <div class="card">
+        <h3>Artículos y apuntes</h3>
+        <p>PDF y resúmenes para reforzar teoría básica e intermedia.</p>
+      </div>
+    </div>
+
+    <!-- 2. Recomendaciones de práctica -->
+    <div class="section">
+      <h2>2. Recomendaciones de Práctica</h2>
+
+      <div class="card">
+        <h3>Ejercicios específicos</h3>
+        <p>Problemas generados según tu desempeño previo.</p>
+      </div>
+
+      <div class="card">
+        <h3>Quizzes rápidos</h3>
+        <p>Cuestionarios de 5–10 preguntas para evaluar tu comprensión.</p>
+      </div>
+
+      <div class="card">
+        <h3>Retos y minijuegos</h3>
+        <p>Desafíos de estadística y matemáticas para aprender jugando.</p>
+      </div>
+    </div>
+
+    <!-- 3. Sociales -->
+    <div class="section">
+      <h2>3. Recomendaciones Sociales y Comunidad</h2>
+
+      <div class="card">
+        <h3>Grupos activos</h3>
+        <p>Únete al grupo <strong>“Estadística Intermedia”</strong> para resolver ejercicios en comunidad.</p>
+      </div>
+
+      <div class="card">
+        <h3>Foros recomendados</h3>
+        <p>Preguntas frecuentes sobre regresión y probabilidad.</p>
+      </div>
+
+      <div class="card">
+        <h3>Eventos y webinars</h3>
+        <p>Sesiones de álgebra lineal y resolución de problemas.</p>
+      </div>
+    </div>
+
+    <!-- 4. Motivacionales -->
+    <div class="section">
+      <h2>4. Recomendaciones Motivacionales</h2>
+
+      <div class="card">
+        <h3>Insignias y logros</h3>
+        <p>Completa 3 ejercicios de cálculo para desbloquear la insignia “Calculador Avanzado”.</p>
+      </div>
+
+      <div class="card">
+        <h3>Progreso comparativo</h3>
+        <p>Llevas el 60% de tu nivel completado. ¡Sigue así!</p>
+      </div>
+    </div>
+
+    <!-- 5. Personalización avanzada -->
+    <div class="section">
+      <h2>5. Personalización Avanzada</h2>
+
+      <div class="card">
+        <h3>Algoritmo de recomendaciones</h3>
+        <p>Basado en tu historial de ejercicios, tiempo invertido, desempeño y temas favoritos.</p>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+
